@@ -1,6 +1,6 @@
   * For downloading extra module(s) see [SFSget wiki](https://github.com/DebianDog/SFSget/wiki/SFSget)  
 (or create one yourself by using apt2sfs, Menu > Module Tools > Apt2Sfs)   
-**Important:** Make sure to have the latest 'sfsload' package installed (version 1.0.2 or higher with some fixed bugs)  
+**Important:** Make sure to have the latest [sfsload](http://debiandog.github.io/Jessie/i386/Packages/Included/sfsload_1.0.2_i386.deb) package installed (version 1.0.2 or higher with some fixed bugs)  
 See more here: [Changes and fixes for SFS loading and creating (dec 2016)](https://github.com/DebianDog/SFSget/blob/master/Changes%20and%20fixes%20for%20SFS%20loading%20and%20creating%20(dec%202016).md)   
 Use Synaptic or from terminal:   
 ```
