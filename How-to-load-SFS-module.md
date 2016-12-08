@@ -32,7 +32,7 @@ Deactivate:
 loadmodule -d /path/to/module.squashfs
 ```      
 ![pic2](https://github.com/DebianDog/SFSget/blob/master/screenshots/activate_module.png?raw=true)               
-* Drag and Drop a module onto the 'SFSdrop' icon on the Desktop.
+* Drag and Drop a module onto the 'SFSdrop' icon on the Desktop.   
 A small 'Applications' window will appear from which you can run the program.
 (the module will be unloaded when the window has been closed)   
 From commandline:   
