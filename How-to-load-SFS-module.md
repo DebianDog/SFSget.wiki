@@ -46,6 +46,7 @@ loadsfs /path/module.squashfs
 
 * **Load-sfs-chroot**   Actually meant for a full install, but can be used for frugal install also.  
 A chroot environment will be created using 'unionfs-fuse'.   
+There will be no entry for the program in the Menu.     
 In contrary to the right-click 'Activate' option (see above) a module **can** be loaded from the virtual filesystem, e.g. /root/module.squashfs      
 Same window will appear as when Drag and Drop is used (see above) (the module will be unloaded when the window has been closed)   
 **From commandline:**     
