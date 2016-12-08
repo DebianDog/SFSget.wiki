@@ -2,7 +2,7 @@
 (or create one yourself by using apt2sfs, Menu > Module Tools > Apt2Sfs)   
 
 Then there are several ways to load a module:   
- * Place them in your 'live' folder (where the main 01-filesystem.squashfs is located)
+ * Place them in your 'live' folder (where the main 01-filesystem.squashfs is located)   
 And the module will be loaded every boot (this is only for a frugal install, not when booting from CD)      
 ![pic2](https://github.com/DebianDog/SFSget/blob/master/screenshots/module_in_live.png?raw=true)      
  * Activate through right-click menu in filemanager.
