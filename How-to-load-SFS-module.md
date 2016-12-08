@@ -1,6 +1,6 @@
   * For downloading extra module(s) see [SFSget wiki](https://github.com/DebianDog/SFSget/wiki/SFSget)  
 (or create one yourself by using apt2sfs, Menu > Module Tools > Apt2Sfs)   
-**Important:** Make sure to have the latest 'sfsload' package installed (version 1.0.2 or higher with some fixed bugs)
+**Important:** Make sure to have the latest 'sfsload' package installed (version 1.0.2 or higher with some fixed bugs)  
 See more here: [Changes and fixes for SFS loading and creating (dec 2016)](https://github.com/DebianDog/SFSget/blob/master/Changes%20and%20fixes%20for%20SFS%20loading%20and%20creating%20(dec%202016).md)   
 Use Synaptic or from terminal:   
 ```
@@ -8,7 +8,7 @@ apt-get update
 apt-get install sfsload
 ```     
 
-There are several ways to load a module:   
+##### There are several ways to load a module:   
 * Place them in your 'live' folder (where the main 01-filesystem.squashfs is located)   
 And the module will be loaded every boot (this is only for a frugal install, not when booting from CD)      
 ![pic2](https://github.com/DebianDog/SFSget/blob/master/screenshots/module_in_live.png?raw=true)      
