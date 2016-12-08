@@ -20,16 +20,16 @@ Note: the module must be located on an actual storage e.g. on /mnt/sda1
 Then the program should be in the menu (see bottom of screenshot below)  
 Use "Activate module (safe mode)" (no overwrite) if you don't want any files being overwritten.   
 Unload the module by right-click menu > Deactivate module   
-To use from the commandline:   
-Activate:   
+**To use from the commandline:**   
+##### Activate:   
 ```
 loadmodule -a /path/to/module.squashfs
 ```   
-Activate safe mode, no overwrite:   
+##### Activate safe mode, no overwrite:   
  ```
 loadmodule -ano /path/to/module.squashfs
 ```
-Deactivate:
+##### Deactivate:
  ```
 loadmodule -d /path/to/module.squashfs
 ```      
@@ -38,17 +38,17 @@ loadmodule -d /path/to/module.squashfs
 * **Drag and Drop a module** onto the 'SFSdrop' icon on the Desktop.   
 A small 'Applications' window will appear from which you can run the program.
 (the module will be unloaded when the window has been closed)   
-From commandline:   
+**From commandline:**   
 ```
 loadsfs /path/module.squashfs
 ```            
 ![pic2](https://github.com/DebianDog/SFSget/blob/master/screenshots/dropmodule.png?raw=true)   
 
 * **Load-sfs-chroot**   Actually meant for a full install, but can be used for frugal install also.  
-A chroot environment will be created using 'unionfs-fuse'.
+A chroot environment will be created using 'unionfs-fuse'.   
 In contrary to the right-click 'Activate' option (see above) a module **can** be loaded from the virtual filesystem, e.g. /root/module.squashfs      
 Same window will appear as when Drag and Drop is used (see above) (the module will be unloaded when the window has been closed)   
-  From commandline:     
+**From commandline:**     
 ```
 loadsfs-fuse /path/module.squashfs
 ```     
