@@ -1,4 +1,4 @@
-    * First download module(s) see [SFSget wiki](https://github.com/DebianDog/SFSget/wiki/SFSget)  
+  * First download module(s) see [SFSget wiki](https://github.com/DebianDog/SFSget/wiki/SFSget)  
 (or create one yourself by using apt2sfs, Menu > Module Tools > Apt2Sfs)   
 
 There are several ways to load a module:   
