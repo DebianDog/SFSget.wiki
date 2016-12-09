@@ -54,3 +54,18 @@ Same window will appear as when Drag and Drop is used (see above) (the module wi
 loadsfs-fuse /path/module.squashfs
 ```     
 ![pic2](https://github.com/DebianDog/SFSget/blob/master/screenshots/load-sfs-chrooted.png?raw=true)
+
+**Note:** Currently it's not supported to load more than 7 modules in one session, this will be fixed in next ISO release (or I'll upload a new initrd1.xz with the fix and put a link here, don't know yet)   
+
+But here's a workaround for that:   
+Run in terminal:   
+```	
+for i in {8..63}; do if [ -e /dev/loop$i ]; then continue; fi; \
+mknod /dev/loop$i b 7 $i; chown --reference=/dev/loop0 /dev/loop$i; \
+chmod --reference=/dev/loop0 /dev/loop$i; done
+````   
+And you can load up to 64 modules.   
+(can put the command in a script also, then to run at every login put it in /root/Startup (or adding to /etc/rc.local should work also, did't test though))   
+   
+	
+
