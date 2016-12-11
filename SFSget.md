@@ -7,7 +7,7 @@ apt-get install sfsget
 ```     
 Or [download deb package](http://debiandog.github.io/Jessie/i386/Packages/Extra/sfsget_1.0.0_i386.deb) and install:
 ```
-dpkg -i sfsget_1.0.0_i386.deb
+dpkg -i sfsget_1.0.1_i386.deb
 ```    
 
 ![pic2](https://github.com/DebianDog/SFSget/blob/master/screenshots/pic1.png?raw=true)  
